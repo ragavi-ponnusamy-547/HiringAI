@@ -1,0 +1,157 @@
+.resume-upload-container, .resume-analysis-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-bottom: var(--space-3xl);
+}
+
+/* Upload Style */
+.upload-wrapper {
+  padding: var(--space-2xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dropzone {
+  width: 100%;
+  max-width: 600px;
+  height: 280px;
+  border: 2px dashed var(--border-primary);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  background: var(--bg-tertiary);
+  padding: var(--space-lg);
+}
+
+.dropzone:hover, .dropzone.dragging {
+  border-color: var(--accent-primary);
+  background: hsla(250, 90%, 65%, 0.04);
+}
+
+.dropzone.loading {
+  cursor: wait;
+}
+
+.upload-status {
+  text-align: center;
+}
+
+.file-info {
+  display: block;
+}
+
+.upload-error {
+  background: hsla(0, 80%, 60%, 0.08);
+  border: 1px solid hsla(0, 80%, 60%, 0.15);
+  border-radius: var(--radius-md);
+}
+
+/* Analysis Layout */
+.analysis-grid {
+  grid-template-columns: 1fr 2fr;
+  gap: var(--space-lg);
+}
+
+.score-panel {
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-value {
+  font-size: var(--text-5xl);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.score-metric {
+  border-bottom: 1px solid var(--border-primary);
+}
+
+.score-metric:last-child {
+  border-bottom: none;
+}
+
+.info-panel {
+  padding: var(--space-xl);
+}
+
+.profile-header {
+  border-bottom: 1px solid var(--border-primary);
+  padding-bottom: var(--space-md);
+}
+
+.skills-comparison {
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.skills-column {
+  background: var(--bg-tertiary);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-primary);
+}
+
+.column-title {
+  display: flex;
+  align-items: center;
+}
+
+.resume-details-sections {
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-lg);
+}
+
+.section-card {
+  padding: var(--space-lg);
+}
+
+.details-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.details-item {
+  padding-left: var(--space-sm);
+  position: relative;
+}
+
+.details-item::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--accent-primary);
+}
+
+.color-success {
+  color: var(--accent-success);
+}
+
+.color-danger {
+  color: var(--accent-danger);
+}
+
+.py-xs {
+  padding-top: var(--space-xs);
+  padding-bottom: var(--space-xs);
+}
+
+@media (max-width: 1024px) {
+  .analysis-grid, .resume-details-sections {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .skills-comparison {
+    grid-template-columns: 1fr;
+  }
+}

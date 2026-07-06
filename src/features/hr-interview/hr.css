@@ -1,0 +1,42 @@
+.hr-round-container {
+  max-width: 950px;
+  margin: 0 auto;
+  padding-bottom: var(--space-3xl);
+}
+
+.star-tip-box {
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-sm);
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.star-tip-box h4 {
+  font-size: var(--text-xs);
+  color: var(--accent-primary-hover);
+}
+
+.star-tip-box p {
+  font-size: 11px;
+}
+
+.ml-md {
+  margin-left: var(--space-md);
+}
+
+.border-radius-sm {
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 768px) {
+  .question-box {
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+  
+  .star-tip-box {
+    margin-left: 0;
+    max-width: 100%;
+  }
+}
